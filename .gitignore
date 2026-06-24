@@ -1,0 +1,42 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+*.egg
+
+# ---- Virtual environments ----
+.venv/
+venv/
+env/
+ENV/
+
+# ---- uv ----
+# The lockfile IS committed (reproducible installs); the venv is not.
+
+# ---- Tooling caches ----
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# ---- SA3 Studio runtime output ----
+# Generated audio, stems, remixes, and MIDI are user artifacts, not source.
+outputs/
+
+# ---- Model weights / caches (downloaded on first run) ----
+*.ckpt
+*.safetensors
+*.th
+hf_cache/
+
+# ---- Editor / OS ----
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db

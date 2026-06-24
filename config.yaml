@@ -1,0 +1,19 @@
+# SA3 Studio Configuration Defaults
+
+model: auto
+device: auto
+output_dir: outputs
+
+demucs_model: htdemucs
+demucs_segment: 16
+
+# Half-precision (fp16) for the SA3 model. "auto" = fp16 on CUDA, fp32 elsewhere.
+# fp16 roughly halves VRAM and speeds up generation on supported GPUs.
+model_half: auto
+
+# Default export format for generated/edited audio: wav | flac | mp3.
+output_format: wav
+
+# Optional Hugging Face cache directory. If set, HF_HUB_CACHE is configured before model loading.
+# Useful if your main drive is small and you want models on a larger partition.
+hf_cache_dir: ""

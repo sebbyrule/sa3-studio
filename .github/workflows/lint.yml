@@ -1,0 +1,25 @@
+name: Lint
+
+# Runs Ruff on every push and pull request. The model-inference tests are not run
+# in CI: they download multi-gigabyte weights and need a GPU to be practical, so
+# they are intended to be run locally (see CONTRIBUTING.md).
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  ruff:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v5
+
+      - name: Ruff lint
+        run: uvx ruff check src tests
+
+      - name: Ruff format check
+        run: uvx ruff format --check src tests
