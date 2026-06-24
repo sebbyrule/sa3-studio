@@ -1,0 +1,14 @@
+# Normalize line endings: text files stored as LF in the repo, checked out
+# native on each OS. Keeps diffs clean across Windows/macOS/Linux contributors.
+* text=auto eol=lf
+
+# Treat binary audio/model assets as binary (never line-ending converted).
+*.wav binary
+*.flac binary
+*.mp3 binary
+*.mid binary
+*.ckpt binary
+*.safetensors binary
+*.th binary
+*.png binary
+*.jpg binary
